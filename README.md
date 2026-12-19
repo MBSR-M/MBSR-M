@@ -12,6 +12,14 @@ I build Python tools for smart-meter operations, connected devices, and event-dr
 - **Data infrastructure:** Kafka producers, Python APIs, and data pipelines that can handle retries, duplicate events, and late arrivals.
 - **Connected systems:** device communication, network simulation, and Raspberry Pi self-hosting.
 
+### Professional experience
+
+- **CyanConnode · Assistant Manager, System Integration** (2024–present). My current focus is smart-metering integration and the software around it: head-end systems, meter reads, event monitoring, and operational tooling.
+- **Thomson Digital · Technical Lead** (2023–2024). Led the migration of an exam-prep backend from Python to Java APIs. Built microservices on AWS ECS with RabbitMQ and wrote data-migration tooling for a move from MySQL to MongoDB Atlas. Also worked on PDF extraction and generative AI prototypes.
+- **Python API consulting** (2021–2023). Built REST APIs with FastAPI, Django REST Framework, and Flask, and worked with Redis, AWS Lambda, and S3.
+
+I started out building SharePoint workflows and web applications. These days, I’m most interested in how device data becomes something engineers can test, trace, and act on.
+
 ### Selected projects
 
 | Project | What it does |
