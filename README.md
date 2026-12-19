@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="MBSR • Software for connected systems" width="100%">
+  <img src="./assets/profile-banner.svg" alt="Mubashir • Software for connected systems" width="100%">
 </p>
 
-# Hi, I’m MBSR
+# Hi, I’m Mubashir
 
 I build Python tools for smart-meter operations, connected devices, and event-driven data systems. I’m especially interested in what happens between a device sending an event and someone being able to act on it.
 
