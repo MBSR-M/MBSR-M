@@ -8,9 +8,28 @@ I build Python tools for smart-meter operations, connected devices, and event-dr
 
 ### What I work on
 
-- **Smart utilities:** on-demand meter reads, event monitoring, operational reporting, and test tools for head-end systems (HES).
-- **Data infrastructure:** Kafka producers, Python APIs, and data pipelines that can handle retries, duplicate events, and late arrivals.
-- **Connected systems:** device communication, network simulation, and Raspberry Pi self-hosting.
+| Focus | What interests me |
+| :--- | :--- |
+| **Secure data communication** | How devices and gateways establish trust, protect telemetry, and make published data traceable. |
+| **Smart utility systems** | Smart-meter reads, event monitoring, operational reporting, and repeatable tests for head-end systems (HES). |
+| **Grid computing & distributed systems** | Exploring how to schedule, retry, and observe workloads across multiple nodes, from edge devices to cloud workers. |
+| **Event-driven backends** | Python and Java APIs, Kafka and RabbitMQ messaging, and pipelines designed for duplicate or late events. |
+
+### From meter to insight
+
+An illustrative path from field telemetry to the tools that engineers use to investigate it.
+
+```mermaid
+flowchart LR
+    Meter[Smart meter] -->|Readings and events| Gateway[Gateway]
+    Gateway -->|Device data| HES[Head-end system]
+    HES --> Stream[Event pipeline]
+    Stream --> Tools[APIs and dashboards]
+    classDef edge fill:#11344a,stroke:#63dfcf,color:#eefcff;
+    classDef service fill:#222e50,stroke:#88b8ff,color:#f2f6ff;
+    class Meter,Gateway edge;
+    class HES,Stream,Tools service;
+```
 
 ### Professional experience
 
@@ -18,7 +37,16 @@ I build Python tools for smart-meter operations, connected devices, and event-dr
 - **Thomson Digital · Technical Lead** (2023–2024). Led the migration of an exam-prep backend from Python to Java APIs. Built microservices on AWS ECS with RabbitMQ and wrote data-migration tooling for a move from MySQL to MongoDB Atlas. Also worked on PDF extraction and generative AI prototypes.
 - **Python API consulting** (2021–2023). Built REST APIs with FastAPI, Django REST Framework, and Flask, and worked with Redis, AWS Lambda, and S3.
 
-I started out building SharePoint workflows and web applications. These days, I’m most interested in how device data becomes something engineers can test, trace, and act on.
+<details>
+<summary><strong>Earlier roles and education</strong></summary>
+
+- **Web Developer · SI Technologies** (2019–2021): Python backend development, automated testing, performance tuning, and AWS deployments.
+- **SharePoint Developer · CMS Info Systems** (2016–2018): C# components, document workflows, and publishing approvals.
+- **Network Engineer · NetConnectGlobal** (2015–2016): network monitoring, connectivity troubleshooting, and operations documentation.
+- **IT Support Specialist · KnoahSoft** (2013–2014): software and hardware troubleshooting, deployment support, and product training.
+- **Education:** MSc in Computer Networking, University of Bedfordshire; BTech in Computer Science, Jawaharlal Nehru Technological University.
+
+</details>
 
 ### Selected projects
 
@@ -32,9 +60,16 @@ I started out building SharePoint workflows and web applications. These days, I�
 
 ### Stack
 
-`Python` · `Kafka` · `MySQL` · `Redis` · `Docker` · `Linux` · `DLMS/COSEM`
+| Area | Tools I’ve worked with |
+| :--- | :--- |
+| **APIs & services** | Python, FastAPI, Flask, Django REST Framework, Java, Spring Boot |
+| **Messaging & storage** | Kafka, RabbitMQ, Redis, MySQL, PostgreSQL, MongoDB Atlas |
+| **Cloud & deployment** | AWS ECS, Lambda, S3, Docker, Linux |
+| **Meter lab** | DLMS/COSEM, topology simulation, Raspberry Pi |
 
 ### Latest project activity
+
+[![Project activity refresh](https://github.com/MBSR-M/MBSR-M/actions/workflows/refresh-profile.yml/badge.svg?branch=master)](https://github.com/MBSR-M/MBSR-M/actions/workflows/refresh-profile.yml)
 
 <!-- activity:start -->
 | Public project | Last push (UTC) |
