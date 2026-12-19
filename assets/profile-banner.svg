@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">MBSR | Software for connected systems</title>
+  <desc id="desc">Three meter nodes send signals through a gateway to a head-end system.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0b1528"/><stop offset="1" stop-color="#102539"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#64f0ce"/><stop offset="1" stop-color="#8abbff"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a8d3ff" stroke-opacity=".08"/></pattern>
+    <clipPath id="edge"><rect width="1200" height="320" rx="25"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1200" height="320" fill="url(#bg)"/><rect x="590" width="610" height="320" fill="url(#grid)"/>
+    <path d="M0 319h1200" stroke="url(#accent)" stroke-width="3"/><rect x="57" y="57" width="12" height="12" rx="3" fill="#64f0ce"/>
+    <g font-family="ui-monospace,Consolas,monospace"><text x="82" y="68" fill="#a2b9d2" font-size="18" letter-spacing="3">DEVELOPER PROFILE</text><text x="61" y="260" fill="#a2b9d2" font-size="17" letter-spacing="1">PYTHON / SMART UTILITIES / EVENT STREAMING</text></g>
+    <g font-family="system-ui,Segoe UI,sans-serif"><text x="55" y="157" fill="#f2f7ff" font-size="96" font-weight="750" letter-spacing="-5">MBSR</text><text x="59" y="212" fill="#7fedd5" font-size="33" font-weight="550">Software for connected systems</text></g>
+    <g fill="none" stroke="#3e657c" stroke-width="2"><path d="M711 88h62l57 72m-119 0h119m-119 72h62l57-72m92 0h93"/></g>
+    <g fill="#13283e" stroke="#76e5d1" stroke-width="2"><rect x="673" y="70" width="38" height="36" rx="8"/><rect x="673" y="142" width="38" height="36" rx="8"/><rect x="673" y="214" width="38" height="36" rx="8"/><rect x="830" y="133" width="92" height="54" rx="10"/><rect x="1015" y="133" width="104" height="54" rx="10"/></g>
+    <g fill="#d2ebf7" font-size="15" font-family="ui-monospace,Consolas,monospace" text-anchor="middle"><text x="692" y="93">01</text><text x="692" y="165">02</text><text x="692" y="237">03</text><text x="876" y="165">GW</text><text x="1067" y="165">HES</text></g>
+    <circle cx="775" cy="160" r="4" fill="#64f0ce"/><circle cx="970" cy="160" r="4" fill="#8abbff"/>
+    <g fill="#a2b9d2" font-family="ui-monospace,Consolas,monospace" font-size="15" letter-spacing="2"><text x="658" y="282">METERS</text><text x="832" y="282">GATEWAY</text><text x="1010" y="282">HEAD-END</text></g>
+  </g>
+</svg>
