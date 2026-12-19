@@ -1,50 +1,40 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="MBSR • Software for connected systems" width="100%">
+</p>
 
-# Hi, I'm MBSR 👋
+# Hi, I’m MBSR
 
-### Building with Python, data & connected systems
+I build Python tools for smart-meter operations, connected devices, and event-driven data systems. I’m especially interested in what happens between a device sending an event and someone being able to act on it.
 
-**Smart meters · Secure communication · Data streaming · IoT**
+### What I work on
 
-[![GitHub](https://img.shields.io/badge/GitHub-MBSR--M-181717?style=for-the-badge&logo=github)](https://github.com/MBSR-M)
+- **Smart utilities:** on-demand meter reads, event monitoring, operational reporting, and test tools for head-end systems (HES).
+- **Data infrastructure:** Kafka producers, Python APIs, and data pipelines that can handle retries, duplicate events, and late arrivals.
+- **Connected systems:** device communication, network simulation, and Raspberry Pi self-hosting.
 
-</div>
+### Selected projects
 
----
-
-## A little about me
-
-I enjoy exploring practical software for connected devices, data pipelines, and smarter infrastructure. My projects bring together Python, messaging systems, and data tools to solve real-world engineering problems.
-
-- ⚡ Exploring smart-meter operations and connected systems
-- 🔐 Building around secure device communication
-- 🌊 Working with event streaming and data platforms
-- 🛠️ Creating tools for reliable, useful software
-
-## Featured projects
-
-| Project | What it's about |
+| Project | What it does |
 | :--- | :--- |
-| [**GridSentinel**](https://github.com/MBSR-M/gridsentinel) | A smart-meter operations intelligence platform bringing together data, messaging, and monitoring tools. |
-| [**GridTrust Secure Protocol**](https://github.com/MBSR-M/GridTrust-Secure-Protocol-GTSP-) | A Python-first secure communication protocol for smart meters, energy systems, and industrial IoT. |
-| [**KafkaIgnite**](https://github.com/MBSR-M/kafkaignite) | A Python Kafka producer library for data streaming. |
-| [**Latencify**](https://github.com/MBSR-M/latencify) | A content-delivery project exploring edge computing, Kafka, and Redis. |
+| **Meter Mesh Studio** · Personal lab | A visual smart-meter test bench. Model meters, mesh links, and gateways, then exercise synthetic readings and events with a test HES over DLMS/COSEM. |
+| [**GridSentinel**](https://github.com/MBSR-M/gridsentinel) | A smart-meter operations project that brings together meter data, messaging, and monitoring. |
+| [**GridTrust Secure Protocol**](https://github.com/MBSR-M/GridTrust-Secure-Protocol-GTSP-) | A Python-first experiment in secure communication between devices and gateways. |
+| [**KafkaIgnite**](https://github.com/MBSR-M/kafkaignite) | A Python Kafka producer library for publishing events to streaming pipelines. |
+| [**Latencify**](https://github.com/MBSR-M/latencify) | An experiment in edge content delivery using Kafka for updates and Redis for caching. |
 
-## Technologies in my projects
+### Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+`Python` · `Kafka` · `MySQL` · `Redis` · `Docker` · `Linux` · `DLMS/COSEM`
 
----
+### Latest project activity
 
-<div align="center">
+<!-- activity:start -->
+| Public project | Last push (UTC) |
+| :--- | :--- |
+| [GridTrust Secure Protocol](https://github.com/MBSR-M/GridTrust-Secure-Protocol-GTSP-) | 09 Dec 2026 |
+| [GridSentinel](https://github.com/MBSR-M/gridsentinel) | 09 Oct 2026 |
+| [KafkaIgnite](https://github.com/MBSR-M/kafkaignite) | 14 Mar 2025 |
+| [Latencify](https://github.com/MBSR-M/latencify) | 10 Sep 2024 |
+<!-- activity:end -->
 
-**Thanks for visiting!**  
-[Explore my repositories →](https://github.com/MBSR-M?tab=repositories)
-
-</div>
+[Explore my GitHub repositories →](https://github.com/MBSR-M?tab=repositories)
